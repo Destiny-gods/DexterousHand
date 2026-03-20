@@ -1,0 +1,344 @@
+<mujoco model="Arm_Hand">
+  <compiler angle="radian"/>
+  <option timestep="0.002"
+          integrator="Euler"
+          cone="pyramidal"
+          iterations="50"
+          ls_iterations="20"
+          noslip_iterations="20"
+          tolerance="1e-6"
+          noslip_tolerance="1e-6"/>
+
+  <default>
+    <joint armature="0.01" damping="0.5" limited="true"/>
+    <geom friction="1.0 0.005 0.0001" condim="6" solref="0.01 1" solimp="0.95 0.99 0.001 0.5 2"/>
+
+    <default class="yinshi_rubber">
+        <geom friction="1.5 0.1 0.005" condim="4" solref="0.002 1" solimp="0.9 0.95 0.001" rgba="0.3 0.3 0.3 1"/>
+    </default>
+  </default>
+
+  <equality>
+      <joint joint1="right_index_1_joint" joint2="right_index_2_joint" polycoef="0 0.9 0 0"/>
+      <joint joint1="right_middle_1_joint" joint2="right_middle_2_joint" polycoef="0 0.9 0 0"/>
+      <joint joint1="right_ring_1_joint" joint2="right_ring_2_joint" polycoef="0 0.9 0 0"/>
+      <joint joint1="right_little_1_joint" joint2="right_little_2_joint" polycoef="0 0.9 0 0"/>
+      <joint joint1="right_thumb_2_joint" joint2="right_thumb_3_joint" polycoef="0 0.8 0 0"/>
+      <joint joint1="right_thumb_2_joint" joint2="right_thumb_4_joint" polycoef="0 0.8 0 0"/>
+  </equality>
+  <actuator>
+    <position name="pos_joint1" joint="joint1" kp="80" kv="15" ctrllimited="true" ctrlrange="-3.14 3.14"/>
+    <position name="pos_joint2" joint="joint2" kp="80" kv="15" ctrllimited="true" ctrlrange="-3.14 3.14"/>
+    <position name="pos_joint3" joint="joint3" kp="80" kv="15" ctrllimited="true" ctrlrange="-3.14 3.14" />
+    <position name="pos_joint4" joint="joint4" kp="120" kv="15" ctrllimited="true" ctrlrange="-3.14 3.14"/>
+    <position name="pos_joint5" joint="joint5" kp="80" kv="15" ctrllimited="true" ctrlrange="-1.57 1.57"/>
+    <position name="pos_joint6" joint="joint6" kp="80" kv="15" ctrllimited="true" ctrlrange="-1.57 1.57"/>
+    <position name="pos_joint7" joint="joint7" kp="80"  kv="15"  ctrllimited="true" ctrlrange="-1.57 1.57"/>
+
+    <position name="pos_thumb1" joint="right_thumb_1_joint" kp="400" kv="40" ctrllimited="true" ctrlrange="-1.5 1.5"/>
+    <position name="pos_thumb2" joint="right_thumb_2_joint" kp="400" kv="40" ctrllimited="true" ctrlrange="0 1.5"/>
+    <position name="pos_index1" joint="right_index_1_joint"   kp="80" kv="15" ctrllimited="true" ctrlrange="0 1.5"/>
+    <position name="pos_middle1" joint="right_middle_1_joint" kp="80" kv="15" ctrllimited="true" ctrlrange="0 1.5"/>
+    <position name="pos_ring1" joint="right_ring_1_joint"     kp="400" kv="40" ctrllimited="true" ctrlrange="0 1.5"/>
+    <position name="pos_little1" joint="right_little_1_joint" kp="400" kv="40" ctrllimited="true" ctrlrange="0 1.5"/>
+  </actuator>
+  <sensor>
+    <touch name="palm_touch"       site="palm_touch_site"/>
+    <touch name="thumb_proximal_pad_touch"  site="thumb_proximal_pad_site"/>
+    <touch name="thumb_middle_pad_touch"    site="thumb_middle_pad_site"/>
+    <touch name="thumb_distal_pad_touch"    site="thumb_distal_pad_site"/>
+    <touch name="thumb_tip_touch"           site="thumb_tip_site"/>
+    <touch name="index_proximal_pad_touch"  site="index_proximal_pad_site"/>
+    <touch name="index_distal_pad_touch"    site="index_distal_pad_site"/>
+    <touch name="index_tip_touch"           site="index_tip_site"/>
+    <touch name="middle_proximal_pad_touch" site="middle_proximal_pad_site"/>
+    <touch name="middle_distal_pad_touch"   site="middle_distal_pad_site"/>
+    <touch name="middle_tip_touch"          site="middle_tip_site"/>
+    <touch name="ring_proximal_pad_touch"   site="ring_proximal_pad_site"/>
+    <touch name="ring_distal_pad_touch"     site="ring_distal_pad_site"/>
+    <touch name="ring_tip_touch"            site="ring_tip_site"/>
+    <touch name="little_proximal_pad_touch" site="little_proximal_pad_site"/>
+    <touch name="little_distal_pad_touch"   site="little_distal_pad_site"/>
+    <touch name="little_tip_touch"          site="little_tip_site"/>
+  </sensor>
+  <contact>
+    <exclude body1="Link7" body2="right_thumb_1"/>
+    <exclude body1="Link7" body2="right_thumb_2"/>
+    <exclude body1="Link7" body2="right_index_1"/>
+  </contact>
+  <asset>
+    <texture name="texplane" type="2d" builtin="checker" rgb1=".2 .3 .4" rgb2=".1 0.15 0.2" width="100" height="100"/>
+    <material name="matplane" reflectance="0.3" texture="texplane" texrepeat="2 2" texuniform="true"/>
+    <texture name="skybox" type="skybox" builtin="gradient" rgb1=".4 .6 .8" rgb2="0 0 0" width="800" height="800" mark="random" markrgb="1 1 1"/>
+    <mesh name="base_link_approx" file="base_link_approx.STL"/>
+    <mesh name="Link1_approx" file="Link1_approx.STL"/>
+    <mesh name="Link2_approx" file="Link2_approx.STL"/>
+    <mesh name="Link3_approx" file="Link3_approx.STL"/>
+    <mesh name="Link4_approx" file="Link4_approx.STL"/>
+    <mesh name="Link5_approx" file="Link5_approx.STL"/>
+    <mesh name="Link6_approx" file="Link6_approx.STL"/>
+    <mesh name="handbase_link" file="handbase_link.STL"/>
+    <mesh name="palm_force_sensor" file="palm_force_sensor.STL"/>
+    <mesh name="right_thumb_1" file="right_thumb_1.STL"/>
+    <mesh name="right_thumb_2" file="right_thumb_2.STL"/>
+    <mesh name="right_thumb_3" file="right_thumb_3.STL"/>
+    <mesh name="thumb_force_sensor_2" file="thumb_force_sensor_2.STL"/>
+    <mesh name="right_thumb_4" file="right_thumb_4.STL"/>
+    <mesh name="thumb_force_sensor_3" file="thumb_force_sensor_3.STL"/>
+    <mesh name="thumb_force_sensor_4" file="thumb_force_sensor_4.STL"/>
+    <mesh name="thumb_force_sensor_1" file="thumb_force_sensor_1.STL"/>
+    <mesh name="right_index_1" file="right_index_1.STL"/>
+    <mesh name="right_index_2" file="right_index_2.STL"/>
+    <mesh name="index_force_sensor_2" file="index_force_sensor_2.STL"/>
+    <mesh name="index_force_sensor_3" file="index_force_sensor_3.STL"/>
+    <mesh name="index_force_sensor_1" file="index_force_sensor_1.STL"/>
+    <mesh name="right_middle_1" file="right_middle_1.STL"/>
+    <mesh name="right_middle_2" file="right_middle_2.STL"/>
+    <mesh name="middle_force_sensor_2" file="middle_force_sensor_2.STL"/>
+    <mesh name="middle_force_sensor_3" file="middle_force_sensor_3.STL"/>
+    <mesh name="middle_force_sensor_1" file="middle_force_sensor_1.STL"/>
+    <mesh name="right_ring_1" file="right_ring_1.STL"/>
+    <mesh name="right_ring_2" file="right_ring_2.STL"/>
+    <mesh name="ring_force_sensor_2" file="ring_force_sensor_2.STL"/>
+    <mesh name="ring_force_sensor_3" file="ring_force_sensor_3.STL"/>
+    <mesh name="ring_force_sensor_1" file="ring_force_sensor_1.STL"/>
+    <mesh name="right_little_1" file="right_little_1.STL"/>
+    <mesh name="right_little_2" file="right_little_2.STL"/>
+    <mesh name="little_force_sensor_2" file="little_force_sensor_2.STL"/>
+    <mesh name="little_force_sensor_3" file="little_force_sensor_3.STL"/>
+    <mesh name="little_force_sensor_1" file="little_force_sensor_1.STL"/>
+  </asset>
+  <visual>
+      <headlight diffuse="0.6 0.6 0.6" ambient="0.3 0.3 0.3" specular="0 0 0"/>
+      <rgba haze="0.15 0.25 0.35 1"/>
+      <global azimuth="120" elevation="-20"/>
+  </visual>
+  <worldbody>
+    <light pos="0 0 1.5" dir="0 0 -1" directional="true"/>
+    <geom name="floor" pos="0 0 0" size="0 0 1" type="plane" material="matplane" condim="3" friction="1.0 0.005 0.0001"/>
+    <geom pos="-0.5 0 0" quat="0.5 -0.5 -0.5 -0.5" type="mesh" rgba="0.28 0.28 0.28 1" mesh="base_link_approx" mass="5" contype="1" conaffinity="1" friction="1.0"/>
+
+    <body name="Link1" pos="-0.5 0 0.0695">
+      <inertial pos="3.42332e-05 -0.00615071 0.0454414" quat="0.645777 0.286199 -0.277185 0.65133" mass="0.199945" diaginertia="0.000122487 0.000105313 9.58813e-05"/>
+      <joint name="joint1" pos="0 0 0" axis="0 0 1" range="-3.14159 3.14159" actuatorfrcrange="-15 15"/>
+      <geom type="mesh" rgba="0.28 0.28 0.28 1" mesh="Link1_approx" mass="0.2" contype="1" conaffinity="1" friction="0.4"/>
+
+      <body name="Link2" pos="0 0.0235 0.05" quat="-0.5 0.5 0.5 0.5">
+        <inertial pos="3.57478e-05 -0.0648143 -0.0170389" quat="0.704658 -0.00435994 0.00312238 0.709527" mass="0.228922" diaginertia="0.000129879 0.000121896 0.000112374"/>
+        <joint name="joint2" pos="0 0 0" axis="0 0 1" range="-3.14159 3.14159" actuatorfrcrange="-15 15"/>
+        <geom type="mesh" rgba="0.28 0.28 0.28 1" mesh="Link2_approx" mass="0.23" contype="1" conaffinity="1" friction="0.4"/>
+
+        <body name="Link3" pos="0 -0.1105 -0.0235" quat="0.707107 0.707107 0 0">
+          <inertial pos="0.0326598 0.00449984 0.13869" quat="0.703797 0.0640032 0.0778579 0.703215" mass="0.398505" diaginertia="0.000383445 0.000323094 0.000214882"/>
+          <joint name="joint3" pos="0 0 0" axis="0 0 1" range="-3.14159 3.14159" actuatorfrcrange="-15 15"/>
+          <geom type="mesh" rgba="0.28 0.28 0.28 1" mesh="Link3_approx" mass="0.4" contype="1" conaffinity="1" friction="0.4"/>
+
+          <body name="Link4" pos="0.077 0.0235 0.21049" quat="0.707107 -0.707107 0 0">
+            <inertial pos="-1.69331e-05 0.122042 -0.0258954" quat="0.300326 0.641937 -0.639919 0.297026" mass="0.303855" diaginertia="0.000216081 0.000197724 0.000187295"/>
+            <joint name="joint4" pos="0 0 0" axis="0 0 -1" range="-3.14159 3.14159" actuatorfrcrange="-15 15"/>
+            <geom type="mesh" rgba="0.28 0.28 0.28 1" mesh="Link4_approx" mass="0.3" contype="1" conaffinity="1" friction="0.4"/>
+
+            <body name="Link5" pos="0 0.217 -0.0235" quat="0.707107 -0.707107 0 0">
+              <inertial pos="3.91007e-05 -0.00947872 0.0447583" quat="0.662438 0.245685 -0.23063 0.669047" mass="0.173879" diaginertia="0.000108898 8.79222e-05 8.1838e-05"/>
+              <joint name="joint5" pos="0 0 0" axis="0 0 1" range="-3.14159 3.14159" actuatorfrcrange="-15 15"/>
+              <geom type="mesh" rgba="0.28 0.28 0.28 1" mesh="Link5_approx" mass="0.17" contype="1" conaffinity="1" friction="0.4"/>
+
+              <body name="Link6" pos="0 0.013 0.05" quat="0.707107 0.707107 0 0">
+                <inertial pos="-4.41832e-05 0.0563667 0.00691079" quat="0.355476 0.611155 -0.611654 0.354973" mass="0.198186" diaginertia="0.000173688 0.000167958 9.51261e-05"/>
+                <joint name="joint6" pos="0 0 0" axis="0 0 -1" range="-3.14159 3.14159" actuatorfrcrange="-15 15"/>
+                <geom type="mesh" rgba="0.28 0.28 0.28 1" mesh="Link6_approx" mass="0.2" contype="1" conaffinity="1" friction="0.4"/>
+
+                <body name="Link7" pos="0 0.099 0.013" quat="1 -1 1 1">
+                  <inertial pos="4.40439e-05 -0.00303401 0.0219013" quat="0.697761 0.0368321 -0.0433112 0.714071" mass="0.63366" diaginertia="0.0102918 0.0102457 0.0101539"/>
+
+                  <joint name="joint7" pos="0 0 0" axis="0 0 1" range="-3.14159 3.14159" actuatorfrcrange="-15 15"/>
+                  <geom pos="0 0 -0.05" quat="1 0 0 0" type="mesh" rgba="1 1 1 1" mesh="handbase_link" mass="0.6" contype="1" conaffinity="1" friction="0.4"/>
+                  <geom pos="-0.00036819 0.012296 0.0696" quat="-2.59734e-06 -2.59735e-06 -0.707108 -0.707105" type="mesh" rgba="0.411765 0.411765 0.411765 1" mesh="palm_force_sensor" mass="0.1" contype="1" conaffinity="1" friction="0.3"/>
+
+                  <site name="hand_center" pos="0 0 0.065" size="0.005" rgba="1 0 0 1"/>
+
+                  <site name="palm_touch_site" pos="0 0.014 0.07" size="0.025 0.02 0.015" type="box" rgba="0 1 0 0.5"/>
+
+                  <body name="right_thumb_1" pos="-0.0269 0.02101 0.0189">
+                    <inertial pos="-0.000892587 0.000344906 0.00159994" quat="0.985466 0.0060554 -0.115048 -0.124838" mass="0.00746" diaginertia="1.34891e-07 1.09691e-07 6.68155e-08"/>
+                    <joint name="right_thumb_1_joint" pos="0 0 0" axis="0 0 1" range="-1.5 1.1641" actuatorfrcrange="-6.0 6.0"/>
+                    <geom type="mesh" rgba="1 1 1 1" mesh="right_thumb_1" mass="0.007" contype="1" conaffinity="1" friction="1.5"/>
+
+                    <body name="right_thumb_2" pos="-0.0079252 0.0090599 0.0052" quat="0.0922934 0.0922938 0.701059 0.701056">
+                      <inertial pos="0.0137224 0.0122221 -0.00660616" quat="0.520455 0.480802 -0.518888 0.478238" mass="0.04364" diaginertia="1.55793e-06 1.25338e-06 1.02798e-06"/>
+                      <joint name="right_thumb_2_joint" pos="0 0 0.0001" axis="0 0 1" range="0 0.5864" actuatorfrcrange="-6.0 6.0"/>
+                      <geom type="mesh" rgba="1 1 1 1" mesh="right_thumb_2" mass="0.04" contype="1" conaffinity="1" friction="1.5"/>
+                      <geom pos="0.0087121 0.026305 -0.0067115" quat="0.579327 -0.405437 -0.579328 -0.405439" type="mesh" rgba="0.411765 0.411765 0.411765 1" mesh="thumb_force_sensor_1" mass="0.01" contype="1" conaffinity="1" friction="0.3"/>
+
+                      <site name="thumb_proximal_pad_site" pos="0.009 0.026 -0.007" size="0.007 0.007 0.007" type="box" rgba="0 1 0 0.5"/>
+
+                      <body name="right_thumb_3" pos="0.031403 0.021069 0.00095">
+                        <inertial pos="0.0109569 0.00499005 -0.00765141" quat="0.684928 0.684293 -0.174121 -0.179721" mass="0.01601" diaginertia="7.11249e-07 6.63565e-07 4.4224e-07"/>
+                        <joint name="right_thumb_3_joint" pos="0 0 0" axis="0 0 1" range="0 0.5" actuatorfrcrange="-3.0 3.0"/>
+                        <geom type="mesh" rgba="1 1 1 1" mesh="right_thumb_3" mass="0.016" contype="1" conaffinity="1" friction="1.5"/>
+                        <geom pos="0.011771 0.01699 -0.0077514" quat="-0.562601 0.428173 0.562767 0.4283" type="mesh" rgba="0.411765 0.411765 0.411765 1" mesh="thumb_force_sensor_2" mass="0.01" contype="1" conaffinity="1" friction="0.3"/>
+
+                        <site name="thumb_middle_pad_site" pos="0.011 0.017 -0.007" size="0.005 0.005 0.003" type="box" rgba="0 1 0 0.5"/>
+
+                        <body name="right_thumb_4" pos="0.021903 0.012816 -0.0003">
+                          <inertial pos="0.0172139 0.00693067 -0.00734858" quat="0.313062 0.295147 0.642539 0.634053" mass="0.01172" diaginertia="1.21428e-06 1.21102e-06 4.76293e-07"/>
+                          <joint name="right_thumb_4_joint" pos="0 0 0" axis="0 0 1" range="0 3.14" actuatorfrcrange="-3.0 3.0"/>
+
+                          <geom type="mesh" rgba="1 1 1 1" mesh="right_thumb_4" mass="0.0" contype="0" conaffinity="0" group="1"/>
+                          <geom pos="0.014598 0.01472 -0.0073103" quat="0.615658 -0.347798 -0.615661 -0.347797" type="mesh" class="yinshi_rubber" mesh="thumb_force_sensor_3" mass="0.01" />
+                          <geom pos="0.028987 0.017301 -0.0073512" quat="0.609148 -0.359083 0.609147 0.359081" type="mesh" class="yinshi_rubber" mesh="thumb_force_sensor_4" mass="0.01" />
+                          <geom name="col_thumb_tip" type="box" size="0.0085 0.0085 0.0055" pos="0.022 0.016 -0.007"
+                                rgba="0 0 1 0.2" group="3"
+                                condim="4" friction="1.5 0.1 0.001" solimp="0.95 0.99 0.001" solref="0.004 1"
+                                mass="0.012"/>
+                          <site name="thumb_distal_pad_site" pos="0.015 0.016 -0.007" size="0.007 0.008 0.006" type="box" rgba="0 1 0 0.5"/>
+
+                          <site name="thumb_tip_site" pos="0.03 0.018 -0.00725" size="0.004" type="sphere" rgba="0 1 0 1"/>
+                          <!-- 新增：拇指接触区中心Site（更贴合夹取面） -->
+                          <site name="thumb_grasp_site" pos="0.028 0.017 -0.007" size="0.003" type="sphere" rgba="0 1 1 1"/>
+                        </body >
+                      </body>
+                    </body>
+                  </body>
+                  <body name="right_index_1" pos="-0.038679 0.00056467 0.1064" quat="0.491197 0.508648 -0.50865 -0.491199">
+                    <inertial pos="-0.00250946 0.0129756 -0.00664945" quat="0.43978 0.553736 -0.43972 0.55373" mass="0.02941" diaginertia="1.3073e-06 1.21406e-06 6.04179e-07"/>
+                    <joint name="right_index_1_joint" pos="0 0 0" axis="0 0 1" range="0 1.4381" actuatorfrcrange="-5.0 5.0"/>
+                    <geom type="mesh" rgba="1 1 1 1" mesh="right_index_1" mass="0.029" contype="1" conaffinity="1" friction="1.5"/>
+                    <geom pos="-0.012046 0.019649 -0.006651" quat="0.704358 -0.0873853 -0.701686 -0.0622873" type="mesh" rgba="0.411765 0.411765 0.411765 1" mesh="index_force_sensor_1" mass="0.01" contype="1" friction="0.3"/>
+
+                    <site name="index_proximal_pad_site" pos="-0.012 0.02 -0.006" size="0.008 0.0065 0.0065" type="box" rgba="0 1 0 0.5"/>
+
+                    <body name="right_index_2" pos="-0.0034259 0.032596 -0.00055">
+                      <inertial pos="-0.000626825 0.0280689 -0.00609305" quat="0.701206 0.701662 0.0843061 0.0941982" mass="0.01418" diaginertia="3.02061e-06 2.99764e-06 3.20605e-07"/>
+                      <joint name="right_index_2_joint" pos="0 0 0" axis="0 0 1" range="0 3.14" actuatorfrcrange="-2.0 2.0"/>
+                      <geom type="mesh" rgba="1 1 1 1" mesh="right_index_2" mass="0.0" contype="0" conaffinity="0" group="1"/>
+
+                      <geom pos="-0.0081655 0.037446 -0.0060795" quat="0.693985 0.109758 -0.698536 0.13559" type="mesh" class="yinshi_rubber" mesh="index_force_sensor_2" mass="0.01"/>
+                      <geom pos="-0.0086237 0.052572 -0.0060954" quat="0.66977 -0.257027 -0.658739 -0.226735" type="mesh" class="yinshi_rubber" mesh="index_force_sensor_3" mass="0.01"/>
+                      <geom name="col_index_tip" type="box" size="0.008 0.012 0.005" pos="-0.0085 0.045 -0.006"
+                            rgba="0 0 1 0.2" group="3"
+                            condim="4" friction="1.5 0.1 0.001" solimp="0.95 0.99 0.001" solref="0.004 1"
+                            mass="0.014"/>
+                      <site name="index_distal_pad_site" pos="-0.008 0.037 -0.006" size="0.008 0.007 0.006" type="box" rgba="0 1 0 0.5"/>
+
+                      <site name="index_tip_site" pos="-0.009 0.051 -0.006" size="0.004" type="sphere" rgba="0 1 0 1"/>
+                      <site name="index_grasp_site" pos="-0.0085 0.050 -0.006" size="0.003" type="sphere" rgba="0 1 1 1"/>
+                    </body>
+                  </body>
+
+                  <body name="right_middle_1" pos="-0.0171 0.00056467 0.107" quat="0.499998 0.5 -0.500002 -0.5">
+                    <inertial pos="-0.00250946 0.0129756 -0.00664945" quat="0.439783 0.553733 -0.439724 0.553727" mass="0.02941" diaginertia="1.30729e-06 1.21404e-06 6.04186e-07"/>
+                    <joint name="right_middle_1_joint" pos="0 0 0" axis="0 0 1" range="0 1.4381" actuatorfrcrange="-5.0 5.0"/>
+                    <geom type="mesh" rgba="1 1 1 1" mesh="right_middle_1" mass="0.029" contype="1" conaffinity="1" friction="1.5"/>
+                    <geom pos="-0.012046 0.019649 -0.006651" quat="-0.703076 0.0754056 0.703073 0.0754054" type="mesh" rgba="0.411765 0.411765 0.411765 1" mesh="middle_force_sensor_1" mass="0.01" contype="1" friction="0.3"/>
+
+                    <site name="middle_proximal_pad_site" pos="-0.012 0.02 -0.006" size="0.008 0.0065 0.0065" type="box" rgba="0 1 0 0.5"/>
+
+                    <body name="right_middle_2" pos="-0.0034259 0.032596 -0.00055">
+                      <inertial pos="-0.0010746 0.0294269 -0.00610055" quat="0.701777 0.701805 0.086359 0.0867275" mass="0.01761" diaginertia="3.67099e-06 3.64893e-06 3.50671e-07"/>
+                      <joint name="right_middle_2_joint" pos="0 0 0" axis="0 0 1" range="0 3.14" actuatorfrcrange="-2.0 2.0"/>
+                      <geom type="mesh" rgba="1 1 1 1" mesh="right_middle_2" mass="0.0" contype="0" conaffinity="0" group="1"/>
+
+                      <geom pos="-0.0090859 0.040963 -0.0061003" quat="-0.695008 -0.130248 0.695006 -0.130249" type="mesh" class="yinshi_rubber" mesh="middle_force_sensor_2" mass="0.01"/>
+                      <geom pos="-0.0098294 0.056051 -0.0061006" quat="-0.667101 0.234473 0.667099 0.234472" type="mesh" class="yinshi_rubber" mesh="middle_force_sensor_3" mass="0.01"/>
+                      <geom name="col_middle_tip" type="box" size="0.008 0.012 0.005" pos="-0.0095 0.048 -0.006"
+                            rgba="0 0 1 0.2" group="3"
+                            condim="4" friction="1.5 0.1 0.001" solimp="0.95 0.99 0.001" solref="0.004 1"
+                            mass="0.018"/>
+                      <site name="middle_distal_pad_site" pos="-0.009 0.041 -0.006" size="0.008 0.007 0.006" type="box" rgba="0 1 0 0.5"/>
+
+                      <site name="middle_tip_site" pos="-0.010 0.056 -0.006" size="0.004" type="sphere" rgba="0 1 0 1"/>
+                      <site name="middle_grasp_site" pos="-0.010 0.055 -0.006" size="0.003" type="sphere" rgba="0 1 1 1"/>
+                    </body>
+                  </body>
+
+                  <body name="right_ring_1" pos="0.0045302 0.00056467 0.10683" quat="0.512925 0.48673 -0.486732 -0.512927">
+                    <inertial pos="-0.00250947 0.0129756 -0.00664945" quat="0.43978 0.553736 -0.43972 0.553729" mass="0.02941" diaginertia="1.3073e-06 1.21405e-06 6.04182e-07"/>
+                    <joint name="right_ring_1_joint" pos="0 0 0" axis="0 0 1" range="0 1.4381" actuatorfrcrange="-5.0 5.0"/>
+                    <geom type="mesh" rgba="1 1 1 1" mesh="right_ring_1" mass="0.029" contype="1" conaffinity="1" friction="1.5"/>
+                    <geom pos="-0.0120462 0.0196485 -0.00665098" quat="0.700879 -0.0559904 -0.704887 -0.0936441" type="mesh" rgba="0.411765 0.411765 0.411765 1" mesh="ring_force_sensor_1" mass="0.01" contype="1" friction="0.3"/>
+
+                    <site name="ring_proximal_pad_site" pos="-0.012 0.02 -0.006" size="0.008 0.0065 0.0065" type="box" rgba="0 1 0 0.5"/>
+
+                    <body name="right_ring_2" pos="-0.0034259 0.032596 -0.00055">
+                      <inertial pos="-0.000577496 0.0279529 -0.00609306" quat="0.701185 0.701656 0.0843613 0.0943445" mass="0.01481" diaginertia="3.02577e-06 3.00292e-06 3.20723e-07"/>
+                      <joint name="right_ring_2_joint" pos="0 0 0" axis="0 0 1" range="0 3.14" actuatorfrcrange="-2.0 2.0"/>
+                      <geom type="mesh" rgba="1 1 1 1" mesh="right_ring_2" mass="0.0" contype="0" conaffinity="0" group="1"/>
+
+                      <geom pos="-0.00816549 0.0374458 -0.00607949" quat="0.699529 0.14203 -0.692696 0.103242" type="mesh" class="yinshi_rubber" mesh="ring_force_sensor_2" mass="0.01"/>
+                      <geom pos="-0.00862373 0.0525719 -0.00609539" quat="0.655775 -0.219109 -0.672303 -0.264497" type="mesh" class="yinshi_rubber" mesh="ring_force_sensor_3" mass="0.01"/>
+                      <geom name="col_ring_tip" type="box" size="0.008 0.012 0.005" pos="-0.0085 0.045 -0.006"
+                            rgba="0 0 1 0.2" group="3"
+                            condim="4" friction="1.5 0.1 0.001" solimp="0.95 0.99 0.001" solref="0.004 1"
+                            mass="0.015"/>
+                      <site name="ring_distal_pad_site" pos="-0.008 0.037 -0.006" size="0.008 0.007 0.006" type="box" rgba="0 1 0 0.5"/>
+
+                      <site name="ring_tip_site" pos="-0.010 0.052 -0.006" size="0.004" type="sphere" rgba="0 1 0 1"/>
+                      <site name="ring_grasp_site" pos="-0.010 0.051 -0.006" size="0.003" type="sphere" rgba="0 1 1 1"/>
+                    </body>
+                  </body>
+
+                  <body name="right_little_1" pos="0.025916 0.00056467 0.10365" quat="0.525476 0.473152 -0.473154 -0.525478">
+                    <inertial pos="-0.00250947 0.0129756 -0.00664944" quat="0.439779 0.553734 -0.439722 0.553731" mass="0.02941" diaginertia="1.3073e-06 1.21405e-06 6.04181e-07"/>
+                    <joint name="right_little_1_joint" pos="0 0 0" axis="0 0 1" range="0 1.4381" actuatorfrcrange="-5.0 5.0"/>
+                    <geom type="mesh" rgba="1 1 1 1" mesh="right_little_1" mass="0.029" contype="1" conaffinity="1" friction="1.5"/>
+                    <geom pos="-0.0120462 0.0196485 -0.00665098" quat="0.698121 -0.0371013 -0.706133 -0.112372" type="mesh" rgba="0.411765 0.411765 0.411765 1" mesh="little_force_sensor_1" mass="0.01" contype="1" friction="0.3"/>
+
+                    <site name="little_proximal_pad_site" pos="-0.012 0.02 -0.006" size="0.007 0.0065 0.0065" type="box" rgba="0 1 0 0.5"/>
+
+                    <body name="right_little_2" pos="-0.0034259 0.032596 -0.00055">
+                      <inertial pos="0.000187954 0.0230755 -0.00610157" quat="0.700064 0.699803 0.100851 0.100075" mass="0.01157" diaginertia="1.69363e-06 1.66546e-06 2.40121e-07"/>
+                      <joint name="right_little_2_joint" pos="0 0 0" axis="0 0 1" range="0 3.14" actuatorfrcrange="-2.0 2.0"/>
+                      <geom type="mesh" rgba="1 1 1 1" mesh="right_little_2" mass="0.0" contype="0" conaffinity="0" group="1"/>
+
+                      <geom pos="-0.00645124 0.0276833 -0.00611719" quat="0.702403 0.158797 -0.689045 0.0814212" type="mesh" class="yinshi_rubber" mesh="little_force_sensor_2" mass="0.01"/>
+                      <geom pos="-0.00639723 0.0427069 -0.00611537" quat="0.645296 -0.19817 -0.67877 -0.289124" type="mesh" class="yinshi_rubber" mesh="little_force_sensor_3" mass="0.01"/>
+                      <geom name="col_little_tip" type="box" size="0.007 0.010 0.005" pos="-0.0065 0.035 -0.006"
+                            rgba="0 0 1 0.2" group="3"
+                            condim="4" friction="1.5 0.1 0.001" solimp="0.95 0.99 0.001" solref="0.004 1"
+                            mass="0.012"/>
+                      <site name="little_distal_pad_site" pos="-0.006 0.028 -0.006" size="0.008 0.007 0.006" type="box" rgba="0 1 0 0.5"/>
+
+                      <site name="little_tip_site" pos="-0.007 0.041 -0.006" size="0.004" type="sphere" rgba="0 1 0 1"/>
+                      <site name="little_grasp_site" pos="-0.007 0.040 -0.006" size="0.003" type="sphere" rgba="0 1 1 1"/>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+
+    <body name="workbench_target" pos="0 0.23 0">
+      <inertial pos="0 0 0" quat="0.707107 0 0.707107 0" mass="10" diaginertia="1 1 1"/>
+      <geom type="box" size="0.15 0.15 0.1" rgba="0.76 0.6 0.42 1" mass="10" contype="1" conaffinity="1" friction="0.5"/>
+      <site name="target_zone" pos="0 0 0.101" size="0.05 0.05 0.001" type="box" rgba="0 1 0 0.1"/>
+    </body>
+
+    <body name="workbench" pos="0 -0.18 0.005">
+        <geom type="box" size="0.35 0.25 0.005" rgba="0.36 0.25 0.2 1" friction="1.0 0.005 0.0001"/>
+
+        <geom type="box" size="0.005 0.25 0.025" pos="0.355 0 0.03" rgba="0.36 0.25 0.2 1"/>
+        <geom type="box" size="0.005 0.25 0.025" pos="-0.355 0 0.03" rgba="0.36 0.25 0.2 1"/>
+        <geom type="box" size="0.35 0.005 0.025" pos="0 0.255 0.03" rgba="0.36 0.25 0.2 1"/>
+        <geom type="box" size="0.35 0.005 0.025" pos="0 -0.255 0.03" rgba="0.36 0.25 0.2 1"/>
+    </body>
+
+    <body name="proxy_paper_root" pos="0.05 -0.10 0.006">
+      <joint name="paper_free" type="free"/>
+      <geom name="paper_left" type="box" size="0.04 0.03 0.0005" pos="-0.04 0 0"
+            rgba="0.9 0.9 0.9 1" mass="0.01" contype="1" conaffinity="1"
+            friction="0.5 0.005 0.0001" solref="0.02 1" condim="4"/>
+
+      <body name="paper_right_body" pos="0 0 0">
+        <joint name="buckling_hinge" type="hinge" axis="0 1 0" stiffness="0.005" damping="0.001" range="-1.57 0" springref="-0.05"/>
+        <geom name="paper_right" type="box" size="0.04 0.03 0.0005" pos="0.04 0 0"
+              rgba="0.9 0.9 0.9 1" mass="0.01" contype="1" conaffinity="1"
+              friction="0.5 0.005 0.0001" solref="0.02 1" condim="4"/>
+      </body>
+    </body>
+
+  </worldbody>
+</mujoco>

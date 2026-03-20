@@ -1,0 +1,37 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Mujoco runtime files
+MUJOCO_LOG.TXT
+main/MUJOCO_LOG.TXT
+main/MJDATA.TXT
+main/screenshot.png
+
+# Training and experiment outputs
+logs/
+tb_logs/
+saved_models/
+PP_tac/dataset_force_aware/
