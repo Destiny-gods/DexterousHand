@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="BranchesTreeState">
+    <expand>
+      <path>
+        <item name="ROOT" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="LOCAL_ROOT" type="e8cecc67:BranchNodeDescriptor" />
+      </path>
+      <path>
+        <item name="ROOT" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="REMOTE_ROOT" type="e8cecc67:BranchNodeDescriptor" />
+      </path>
+      <path>
+        <item name="ROOT" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="REMOTE_ROOT" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="GROUP_NODE:origin" type="e8cecc67:BranchNodeDescriptor" />
+      </path>
+    </expand>
+    <select>
+      <path>
+        <item name="ROOT" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="REMOTE_ROOT" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="GROUP_NODE:origin" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="BRANCH:origin/master" type="e8cecc67:BranchNodeDescriptor" />
+      </path>
+    </select>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="46ec2179-b820-43e9-ade6-231e28bcc1c4" name="默认的" comment="">
+      <change beforePath="$PROJECT_DIR$/20260203test.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/demo_modbus.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/demo_modbus_multi-device.py" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectId" id="3AVnZFeOE4nw4a9vmpEJCb2MNo3" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="新增" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="ASKED_ADD_EXTERNAL_FILES" value="true" />
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="settings.editor.selected.configurable" value="com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable" />
+  </component>
+  <component name="RunManager" selected="Python.sensor_baseline_calibrate">
+    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
+      <module name="DexterousHand" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="E:\Anaconda\envs\DL\python.exe" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="diagnose_connection" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="DexterousHand" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="E:\Anaconda\envs\DL\python.exe" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/r1_tactile_rationalized_project/tools" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/r1_tactile_rationalized_project/tools/diagnose_connection.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="readonly_collector" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="DexterousHand" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="E:\Anaconda\envs\DL\python.exe" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/r1_tactile_rationalized_project/tools" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/r1_tactile_rationalized_project/tools/readonly_collector.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="sensor_baseline_calibrate" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="DexterousHand" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="E:\Anaconda\envs\DL\python.exe" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/r1_tactile_rationalized_project/tools" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/r1_tactile_rationalized_project/tools/sensor_baseline_calibrate.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="session_analyze" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="DexterousHand" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="E:\Anaconda\envs\DL\python.exe" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/r1_tactile_rationalized_project/tools" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/r1_tactile_rationalized_project/tools/session_analyze.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="session_collect" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="DexterousHand" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="E:\Anaconda\envs\DL\python.exe" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/r1_tactile_rationalized_project/tools" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/r1_tactile_rationalized_project/tools/session_collect.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Python.diagnose_connection" />
+      <item itemvalue="Python.readonly_collector" />
+      <item itemvalue="Python.sensor_baseline_calibrate" />
+      <item itemvalue="Python.session_analyze" />
+      <item itemvalue="Python.session_collect" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.sensor_baseline_calibrate" />
+        <item itemvalue="Python.session_collect" />
+        <item itemvalue="Python.session_analyze" />
+        <item itemvalue="Python.readonly_collector" />
+        <item itemvalue="Python.diagnose_connection" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="46ec2179-b820-43e9-ade6-231e28bcc1c4" name="默认的" comment="" />
+      <created>1772686658859</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1772686658859</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="origin/master" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="oldMeFiltersMigrated" value="true" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="734" y="351" key="#com.intellij.execution.impl.EditConfigurationsDialog" timestamp="1773813149295">
+      <screen x="0" y="0" width="2560" height="1392" />
+    </state>
+    <state x="734" y="351" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.2560.1392/-1920.242.1536.816@0.0.2560.1392" timestamp="1773813149295" />
+    <state x="1089" y="496" key="#com.intellij.fileTypes.FileTypeChooser" timestamp="1773988595628">
+      <screen x="0" y="0" width="2560" height="1392" />
+    </state>
+    <state x="1089" y="496" key="#com.intellij.fileTypes.FileTypeChooser/0.0.2560.1392/-1920.242.1536.816@0.0.2560.1392" timestamp="1773988595628" />
+    <state x="1060" y="451" key="FileChooserDialogImpl" timestamp="1774013572776">
+      <screen x="0" y="0" width="2560" height="1392" />
+    </state>
+    <state x="636" y="264" key="FileChooserDialogImpl/0.0.1536.816@0.0.1536.816" timestamp="1773819682842" />
+    <state x="1060" y="451" key="FileChooserDialogImpl/0.0.2560.1392/-1920.242.1536.816@0.0.2560.1392" timestamp="1774013572776" />
+    <state width="1066" height="180" key="GridCell.Tab.0.bottom" timestamp="1774013516858">
+      <screen x="0" y="0" width="2560" height="1392" />
+    </state>
+    <state width="1515" height="180" key="GridCell.Tab.0.bottom/0.0.1536.816@0.0.1536.816" timestamp="1773999523026" />
+    <state width="1515" height="180" key="GridCell.Tab.0.bottom/0.0.2560.1392/-1920.242.1536.816@-1920.242.1536.816" timestamp="1774012472789" />
+    <state width="1066" height="180" key="GridCell.Tab.0.bottom/0.0.2560.1392/-1920.242.1536.816@0.0.2560.1392" timestamp="1774013516858" />
+    <state width="1066" height="180" key="GridCell.Tab.0.center" timestamp="1774013516858">
+      <screen x="0" y="0" width="2560" height="1392" />
+    </state>
+    <state width="1515" height="180" key="GridCell.Tab.0.center/0.0.1536.816@0.0.1536.816" timestamp="1773999523025" />
+    <state width="1515" height="180" key="GridCell.Tab.0.center/0.0.2560.1392/-1920.242.1536.816@-1920.242.1536.816" timestamp="1774012472789" />
+    <state width="1066" height="180" key="GridCell.Tab.0.center/0.0.2560.1392/-1920.242.1536.816@0.0.2560.1392" timestamp="1774013516858" />
+    <state width="1066" height="180" key="GridCell.Tab.0.left" timestamp="1774013516858">
+      <screen x="0" y="0" width="2560" height="1392" />
+    </state>
+    <state width="1515" height="180" key="GridCell.Tab.0.left/0.0.1536.816@0.0.1536.816" timestamp="1773999523025" />
+    <state width="1515" height="180" key="GridCell.Tab.0.left/0.0.2560.1392/-1920.242.1536.816@-1920.242.1536.816" timestamp="1774012472788" />
+    <state width="1066" height="180" key="GridCell.Tab.0.left/0.0.2560.1392/-1920.242.1536.816@0.0.2560.1392" timestamp="1774013516858" />
+    <state width="1066" height="180" key="GridCell.Tab.0.right" timestamp="1774013516858">
+      <screen x="0" y="0" width="2560" height="1392" />
+    </state>
+    <state width="1515" height="180" key="GridCell.Tab.0.right/0.0.1536.816@0.0.1536.816" timestamp="1773999523025" />
+    <state width="1515" height="180" key="GridCell.Tab.0.right/0.0.2560.1392/-1920.242.1536.816@-1920.242.1536.816" timestamp="1774012472789" />
+    <state width="1066" height="180" key="GridCell.Tab.0.right/0.0.2560.1392/-1920.242.1536.816@0.0.2560.1392" timestamp="1774013516858" />
+    <state width="1515" height="257" key="GridCell.Tab.1.bottom" timestamp="1773999127509">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1515" height="257" key="GridCell.Tab.1.bottom/0.0.1536.816@0.0.1536.816" timestamp="1773999127509" />
+    <state width="2539" height="488" key="GridCell.Tab.1.bottom/0.0.2560.1392/-1920.242.1536.816@0.0.2560.1392" timestamp="1773995283423" />
+    <state width="1515" height="257" key="GridCell.Tab.1.center" timestamp="1773999127509">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1515" height="257" key="GridCell.Tab.1.center/0.0.1536.816@0.0.1536.816" timestamp="1773999127509" />
+    <state width="2539" height="488" key="GridCell.Tab.1.center/0.0.2560.1392/-1920.242.1536.816@0.0.2560.1392" timestamp="1773995283423" />
+    <state width="1515" height="257" key="GridCell.Tab.1.left" timestamp="1773999127509">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1515" height="257" key="GridCell.Tab.1.left/0.0.1536.816@0.0.1536.816" timestamp="1773999127509" />
+    <state width="2539" height="488" key="GridCell.Tab.1.left/0.0.2560.1392/-1920.242.1536.816@0.0.2560.1392" timestamp="1773995283423" />
+    <state width="1515" height="257" key="GridCell.Tab.1.right" timestamp="1773999127509">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1515" height="257" key="GridCell.Tab.1.right/0.0.1536.816@0.0.1536.816" timestamp="1773999127509" />
+    <state width="2539" height="488" key="GridCell.Tab.1.right/0.0.2560.1392/-1920.242.1536.816@0.0.2560.1392" timestamp="1773995283423" />
+    <state x="781" y="340" key="SettingsEditor" timestamp="1773813227875">
+      <screen x="0" y="0" width="2560" height="1392" />
+    </state>
+    <state x="781" y="340" key="SettingsEditor/0.0.2560.1392/-1920.242.1536.816@0.0.2560.1392" timestamp="1773813227875" />
+    <state x="1093" y="609" key="com.intellij.openapi.vcs.update.UpdateOrStatusOptionsDialogupdate-v2" timestamp="1776665790169">
+      <screen x="0" y="0" width="2560" height="1392" />
+    </state>
+    <state x="1093" y="609" key="com.intellij.openapi.vcs.update.UpdateOrStatusOptionsDialogupdate-v2/0.0.2560.1392/-1920.242.1536.816@0.0.2560.1392" timestamp="1776665790169" />
+    <state x="358" y="137" key="com.intellij.xdebugger.impl.breakpoints.ui.BreakpointsDialogFactory$2" timestamp="1773999022503">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state x="358" y="137" key="com.intellij.xdebugger.impl.breakpoints.ui.BreakpointsDialogFactory$2/0.0.1536.816@0.0.1536.816" timestamp="1773999022503" />
+  </component>
+</project>
